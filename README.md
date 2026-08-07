@@ -9,9 +9,9 @@ OpenWork 桌面应用（Windows）的简体中文本地化翻译。官方 `zh` �
 | 类别 | 数量 | 说明 |
 |---|---|---|
 | 官方 zh 语言包 | 1179 键 | 官方已有（其中约 50 键值为英文，33 键已在本仓库修复） |
-| 新增缺失键 | 698 键 | `zh-new-keys.ts`，官方 zh 缺失、界面回退英文的键 |
+| 新增缺失键 | 712 键 | `zh-new-keys.ts`，官方 zh 缺失、界面回退英文的键 |
 | 修复键 | 47 键 | `zh-fixes.ts`：10 个缺失键 + 4 个共享基础键 + 33 个值仍为英文的键 |
-| **合并后完整语言包** | **1869 键** | `zh.ts`，可直接作为官方 zh.ts 的提交内容 |
+| **合并后完整语言包** | **1871 键** | `zh.ts`，可直接作为官方 zh.ts 的提交内容 |
 | 硬编码字符串翻译 | 872 条 | `hardcoded-strings.json`，UI 中写死的英文字符串（引擎状态、设置面板、Automations、命令面板、Cloud MCP 健康卡等） |
 
 术语约定：`connect.*` 译为「连接」；`OpenWork`、`OpenCode`、`MCP`、`OpenWork Cloud`、`Den`、`Computer Use`、`Automations` 等品牌/专有名词保留英文。占位符（`{count}`、`{path}` 等）与 HTML 标签全部原样保留。
@@ -25,7 +25,7 @@ openwork-zh-translations/
 │   └── TERMINOLOGY.md             # 术语对照表（保留英文项 / 固定译法 / 不可译元素）
 ├── translations/                  # 翻译交付物（可直接提交/审阅）
 │   ├── zh.ts                      # ★ 完整合并语言包（官方 + 新增 + 修复），官方格式
-│   ├── zh-new-keys.ts             # 698 条新增键翻译
+│   ├── zh-new-keys.ts             # 712 条新增键翻译
 │   ├── zh-fixes.ts                # 47 条修复（缺失 + 共享键 + 英文值覆盖）
 │   ├── hardcoded-strings.json     # 872 条硬编码字符串翻译（from → to）
 │   ├── hardcoded-strings-notapplied.json  # 71 条未应用（调试记录，可忽略）

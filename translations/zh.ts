@@ -1,9 +1,10 @@
 // OpenWork 简体中文语言包（完整合并版）
 // ------------------------------------------------------------------
-// 来源：官方 zh.ts（1212 键）
-//       + zh-missing-translations.ts 新增 712 键（其中实际新增 676）
+// 来源：官方 zh 词典（bundle AAe 1185 键，含 2 键仅存在于运行词典）
+//       + zh-missing-translations.ts 新增 712 键（实际插入 690）
 //       + zh-fix-translations.ts 修复 47 键（覆盖 33，新增 14）
-// 生成时间: 2026-08-07
+// 生成时间: 2026-08-07（2026-08-07 复核：补齐 blueprint.welcome_message 与 mcp.auth.oauth_not_supported_hint 2 键）
+// 验证：与 apply-patch.mjs 打补丁后的运行 bundle zh 词典逐键一致（1871 键，0 差异）
 export default {
   "account.mcp_connected_one": "已连接{count}个MCP服务器",
   "account.mcp_connected_other": "已连接{count}个MCP服务器",
@@ -62,6 +63,7 @@ export default {
   "blueprint.starter_explore_desc": "汇总文件并建议最适合先处理的任务。",
   "blueprint.starter_explore_prompt": "汇总此工作区，指出最重要的文件，并建议最适合先处理的任务。",
   "blueprint.starter_explore_title": "探索此工作区",
+  "blueprint.welcome_message": "你好，欢迎使用OpenWork！\n\n大家用OpenWork在电脑上编写CSV文件、自动化浏览器任务，以及将联系人同步到Notion。\n\n但唯一的限制是你的想象力。\n\n你想做什么？",
   "blueprint.welcome_title": "欢迎使用OpenWork",
   "common.add": "添加",
   "common.back": "返回",
@@ -732,6 +734,7 @@ export default {
   "mcp.auth.manual_finish_title": "远程服务器？",
   "mcp.auth.oauth_completed_reload": "OAuth已完成。重新加载引擎以激活MCP。",
   "mcp.auth.oauth_failed": "OAuth身份验证失败。",
+  "mcp.auth.oauth_not_supported_hint": "这可能意味着：\n• MCP服务器未声明OAuth功能\n• 引擎需要重新加载以发现服务器功能\n• 尝试：从CLI运行opencode mcp auth {server}",
   "mcp.auth.open_browser_signin": "我们将打开你的浏览器完成登录。",
   "mcp.auth.port_forward_hint": "提示：如需转发回调端口：ssh -L 19876:127.0.0.1:19876 user@host",
   "mcp.auth.reauth_action": "重新授权OAuth",

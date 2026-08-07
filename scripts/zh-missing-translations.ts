@@ -3,7 +3,7 @@
  * ------------------------------------------------------------
  * 由 en.ts（1863 键）与 zh.ts（1159 键）对比自动提取缺失键后人工翻译
  * 生成日期：2026-08-06（OpenWork dev 分支）
- * 缺失总数：698 键（本文件为第 1/3 部分）
+ * 缺失总数：712 键
  *
  * 用法：将下面这些键值对合并进
  *   apps/app/src/i18n/locales/zh.ts
@@ -308,9 +308,9 @@ export default {
   "connect.error_untouched": "此应用没有任何内容被更改。",
   "den.browser_open_failed_hint": "复制登录链接并在任意浏览器中打开，然后用\"粘贴登录码\"完成登录。",
   "den.cloud_control_plane_clear": "清除服务器配置",
-  "den.cloud_control_plane_clear_confirm": "再次点击以确认清除",
+  "den.cloud_control_plane_clear_confirm": "再次点击以清除",
   "den.cloud_control_plane_clear_confirm_hint": "这只会从本设备移除桌面引导配置。",
-  "den.cloud_control_plane_clear_hint": "移除本设备受管的服务器配置，不删除工作区。",
+  "den.cloud_control_plane_clear_hint": "移除本设备托管的服务器配置，不会删除工作区。",
   "den.cloud_signed_in_desc": "你已登录，可以开始使用 OpenWork Cloud 了。",
   "den.open_dashboard": "打开 Den 控制台",
   "den.cloud_unavailable_body": "本地工作仍然可用。正在自动重新连接。",
@@ -577,12 +577,12 @@ export default {
   "settings.nuke_survives_bootstrap": "引导/组织服务器：{path}",
   "settings.nuke_survives_title": "将保留",
   "settings.nuke_survives_workspaces": "工作区文件夹及其中的文件不会被触碰，但每个工作区的 OpenWork 状态（.opencode/openwork）会被移除。",
-  "settings.open_deeplink_failed": "打开深链接失败",
+  "settings.open_deeplink_failed": "无法打开深层链接",
   "settings.organization_server_current": "当前组织服务器：{url}",
-  "settings.organization_server_default": "使用标准 OpenWork Cloud。",
-  "settings.organization_server_desc": "将 OpenWork 指向你的组织托管的服务器。无需开发者模式即可使用。",
+  "settings.organization_server_default": "正在使用标准 OpenWork Cloud。",
+  "settings.organization_server_desc": "将 OpenWork 指向你组织托管的服务器。此功能无需开发者模式即可使用。",
   "settings.organization_server_title": "组织服务器",
-  "settings.organization_server_url_hint": "粘贴你的组织 OpenWork 服务器 URL。保存会使你退出登录，以便 OpenWork 针对该服务器重新初始化。",
+  "settings.organization_server_url_hint": "粘贴你组织的 OpenWork 服务器 URL。保存将注销当前登录，以便 OpenWork 针对该服务器重新加载。",
   "settings.organization_server_url_label": "组织服务器 URL",
   "settings.opencode_engine_sidecar": "OpenCode 引擎",
   "settings.provider_source_api": "你的密钥",
