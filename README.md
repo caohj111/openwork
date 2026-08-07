@@ -21,6 +21,8 @@ OpenWork 桌面应用（Windows）的简体中文本地化翻译。官方 `zh` �
 ```
 openwork-zh-translations/
 ├── README.md
+├── docs/
+│   └── TERMINOLOGY.md             # 术语对照表（保留英文项 / 固定译法 / 不可译元素）
 ├── translations/                  # 翻译交付物（可直接提交/审阅）
 │   ├── zh.ts                      # ★ 完整合并语言包（官方 + 新增 + 修复），官方格式
 │   ├── zh-new-keys.ts             # 698 条新增键翻译
@@ -31,9 +33,13 @@ openwork-zh-translations/
 │   └── zh-missing-vs-en.json      # 官方 zh 缺失键清单（对照用）
 └── scripts/
     ├── apply-patch.mjs            # 一键补丁脚本（注入本地安装包）
+    ├── verify-batch.mjs           # 字典区命中检查（防误改语言包词典）
     ├── zh-missing-translations.ts # 脚本依赖（与 translations/ 内容一致）
     └── zh-fix-translations.ts     # 脚本依赖
 ```
+
+> 说明：此前分批翻译的硬编码字符串（batch1-18）已全部并入 `hardcoded-strings.json`
+> （872 条，含批量表全部条目且值一致），不单独保留逐批文件，避免重复。
 
 ## 使用方法
 
@@ -49,6 +55,16 @@ node scripts/apply-patch.mjs
 - 脚本会自动定位安装目录的 `resources/app-dist/assets/app-*.js`，备份为 `.bak` 后插入翻译；含语法自校验，失败自动回滚。
 - 应用升级会覆盖 bundle，升级后重新运行一次即可（脚本幂等：已打补丁时进入增量修复模式）。
 - 可通过环境变量 `OW_APP_DIR` 覆盖安装目录。
+
+### 增量补键（高级设置等 22 键）
+
+`apply-patch.mjs` 已覆盖全部语言包键；如需单独验证某批翻译是否误命中语言包词典区：
+
+```powershell
+node scripts/verify-batch.mjs <bundle 副本> <翻译表.mjs>
+```
+
+输出 `dict zone hits` 应为 0（翻译表只应命中代码区硬编码文案，不得触碰词典内部）。
 
 ### 方式二：提交官方翻译仓库
 
