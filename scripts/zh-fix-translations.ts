@@ -62,4 +62,8 @@ export default {
   "settings.runtime_config_no_removed_keys": "未移除任何由 OpenWork 管理的键。",
   "settings.runtime_config_backup_path": "备份：{path}",
   "settings.runtime_config_no_backup": "无需备份。",
+  // ---- 设置面板 tab 标题/描述 英文值修复（2026-08-11）----
+  "settings.tab_cloud_marketplaces": "应用市场与插件",
+  "settings.tab_skills": "技能",
+  "settings.group_cloud": "Cloud",
 };

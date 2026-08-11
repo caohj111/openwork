@@ -77,7 +77,7 @@ if (fixPairs.length < 40) throw new Error('修复翻译文件解析异常，条�
 // 2) 定位 zh 翻译对象
 const marker = t.indexOf(zhMarker);
 if (marker < 0) throw new Error('bundle 中未找到 zh 翻译对象（版本不兼容？）');
-const zhObjStart = t.lastIndexOf('{...du,', marker);
+const zhObjStart = t.lastIndexOf('{...hu,', marker);
 if (zhObjStart < 0) throw new Error('bundle 中未找到 zh 对象起始');
 const zhObjEnd = findObjEnd(t, zhObjStart);
 
@@ -143,7 +143,7 @@ const newBundle = t.slice(0, zhObjStart) + core3 + t.slice(zhObjEnd + 1);
 
 // 7) 写盘前验证：AAe 对象字面量语法必须合法（vm 解析，与浏览器/Electron 一致）
 try {
-  vm.runInNewContext('const du={};const __zh=' + core3 + ';__zh;', {}, { timeout: 10000 });
+  vm.runInNewContext('const hu={};const __zh=' + core3 + ';__zh;', {}, { timeout: 10000 });
 } catch (e) {
   console.error('语法验证失败，未写入任何文件！');
   console.error(e.name + ': ' + e.message);
@@ -153,10 +153,10 @@ try {
 // 8) 写盘 + 写后验证
 fs.writeFileSync(bundlePath, newBundle, 'utf8');
 const check = fs.readFileSync(bundlePath, 'utf8');
-const ckStart = check.indexOf('{...du,', check.lastIndexOf('压缩此会话'));
+const ckStart = check.indexOf('{...hu,', check.lastIndexOf('压缩此会话'));
 const ckEnd = findObjEnd(check, ckStart);
 try {
-  vm.runInNewContext('const du={};const __zh=' + check.slice(ckStart, ckEnd + 1) + ';__zh;', {}, { timeout: 10000 });
+  vm.runInNewContext('const hu={};const __zh=' + check.slice(ckStart, ckEnd + 1) + ';__zh;', {}, { timeout: 10000 });
   console.log('写后验证通过：bundle 语法合法。');
 } catch (e) {
   console.error('写后验证失败！尝试从备份恢复…');

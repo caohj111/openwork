@@ -729,3 +729,11 @@ export default {
   "automations.preferences_section_desc": "预览由 Den 调度并由本桌面执行的重复性工作。",
   "automations.preferences_toggle": "自动化（预览）",
   "automations.preferences_toggle_desc": "在应用中显示自动化。Den 负责维护计划，本登录桌面会执行符合条件的运行。",
+  // ---- 设置面板 tab 标题/描述（2026-08-11 补全）----
+  "settings.tab_ai": "AI 提供商",
+  "settings.tab_preferences": "偏好设置",
+  "settings.tab_permissions": "权限",
+  "settings.tab_description_ai": "连接提供 AI 模型的服务。",
+  "settings.tab_description_preferences": "默认模型、推理与压缩。",
+  "settings.tab_description_permissions": "已授权文件夹与文件访问。",
+};
